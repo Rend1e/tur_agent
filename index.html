@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Саха Турсервис</title>
+  <link rel="stylesheet" href="styles.css"> <!-- подключи при необходимости -->
+</head>
+<body>
+    <!-- ПК-навигация -->
+    <nav class="desktop-nav">
+      <ul>
+        <li><a href="#first">Главная</a></li>
+        <li><a href="#second">Галерея</a></li>
+        <li><a href="#third">Почему мы?</a></li>
+        <li><a href="#fourth">Мерч</a></li>
+        <li><a href="#fifth">Связь</a></li>
+        <li><a href="#" id="show-programs-desktop">Программы</a></li>
+      </ul>
+    </nav>
+
+    <!-- Навигация -->
+    <div class="burger" id="burger">☰</div>
+
+    <nav id="mobile-nav">
+      <ul>
+        <li><a href="#first">Главная</a></li>
+        <li><a href="#second">Галерея</a></li>
+        <li><a href="#third">Почему мы?</a></li>
+        <li><a href="#fourth">Мерч</a></li>
+        <li><a href="#fifth">Связь</a></li>
+        <li><a href="#" id="show-programs">Программы</a></li>
+      </ul>
+    </nav>
+    
+    <div id="nav-overlay"></div>
+
+  <div class="container">
+
+    <!-- Первый блок: Туры -->
+    <section id="first">
+
+      <div class="logo-title">
+        <img src="eagle_logo.svg" alt="Логотип орла" class="logo-svg" />
+      </div>
+
+      <div class="summer-announcement">
+        <h2>Летние туры 2025 от "Саха Турсервис"</h2>
+        <p><strong>Горячие предложения по Республике Саха:</strong></p>
+      
+        <div class="tour-item horizontal">
+          <div class="tour-description">
+            <strong>Экспедиции к Синским столбам (Поющие скалы)</strong><br>
+            Продолжительность: 3 дня / 2 ночи<br>
+            Группа: 4–8 человек
+          </div>
+          <div class="button-group vertical">
+            <a href="#tour1" class="tour-button">Программа</a>
+          </div>
+        </div>
+      
+        <div class="tour-item horizontal">
+          <div class="tour-description">
+            <strong>Сплавы по рекам:</strong><br>
+            🔹 <em>Синяя</em> (Золотые Скалы) – 4 дня / 3 ночи<br>
+            🔹 <em>Амга</em> (Харама Хайата, Уорай) – 3 дня / 2 ночи<br>
+            Группа: 4–8 человек
+          </div>
+          <div class="button-group vertical">
+            <a href="#tour2" class="tour-button">Синяя</a>
+            <a href="#tour3" class="tour-button">Амга</a>
+          </div>
+        </div>
+      
+        <div class="tour-item horizontal">
+          <div class="tour-description">
+            <strong>Рыболовные туры по горным речкам Кобяйского района:</strong><br>
+            🔸 Тумара – 3 дня / 2 ночи<br>
+            🔸 Белянка – 5 дней / 4 ночи<br>
+            Группа: 6 человек
+          </div>
+          <div class="button-group vertical">
+            <a href="#tour4" class="tour-button">Тумара</a>
+            <a href="#tour5" class="tour-button">Белянка</a>
+          </div>
+        </div>
+      
+        <div class="tour-item horizontal">
+          <div class="tour-description">
+            <strong>Однодневный тур в природный парк «Ленские столбы»</strong><br>
+            Продолжительность: 1 день<br>
+            Группа: до 10 человек
+          </div>
+          <div class="button-group vertical">
+            <a href="#tour6" class="tour-button">Программа</a>
+          </div>
+        </div>
+      
+        <p>Запись открыта! Успейте забронировать своё летнее приключение.</p>
+        <p><strong>Контакты:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+          <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+      </div>
+      
+    </section>
+    
+
+    <!-- Второй блок: Галерея -->
+    <section id="second">
+      <h2>Наши приключения</h2>
+      <div class="gallery">
+        <img src="gallery1.jpg" alt="Фото 1">
+        <img src="gallery2.jpg" alt="Фото 2">
+        <img src="gallery3.jpg" alt="Фото 3">
+      </div>
+    </section>
+
+    <!-- Третий блок: Почему выбирают нас -->
+    <section id="third">
+      <h2>Почему выбирают нас?</h2>
+      <p>Наша цель — сделать ваше путешествие по Якутии:</p>
+      <ul>
+        <li><strong>Удобным</strong> — с продуманной организацией и комфортом</li>
+        <li><strong>Познавательным</strong> — с погружением в уникальную культуру и природу края</li>
+        <li><strong>Полезным</strong> — мы вкладываемся в развитие местного туризма</li>
+        <li><strong>Запоминающимся</strong> — создаём яркие эмоции и впечатления</li>
+      </ul>
+      <p><strong>Мы открываем для вас настоящую Якутию — с душой и ответственностью.</strong></p>
+    </section>   
+
+    <!-- Четвёртый блок: Мерч -->
+    <section id="fourth">
+      <h2>Наш мерч</h2>
+      <div class="merch">
+        <img src="shirt.jpg" alt="Футболка">
+        <img src="cap.jpg" alt="Кепка">
+      </div>
+    </section>
+
+    <!-- Пятый блок: Связь (WhatsApp) -->
+    <section id="fifth">
+      <h2>Связаться с нами</h2>
+      <div class="contact-buttons">
+        <a href="https://wa.me/79627369596" target="_blank" class="whatsapp-button">Написать в WhatsApp</a>
+        <a href="https://t.me/+79627369596" target="_blank" class="telegram-button">Написать в Telegram</a>
+      </div>
+    </section>
+    
+
+    <section id="sixth" class="mission-block">
+      <h2>Якутия — неиссякаемый источник вдохновения!</h2>
+      <p>Мы всей душой верим, что наша родная земля — это бесценная сокровищница для развития туризма.</p>
+      <p>Её первозданная красота, древние традиции и уникальная культура создают безграничные возможности для новых открытий.</p>
+      <p><strong>С любовью открываем миру богатства Саха — шаг за шагом, сохраняя и приумножая наследие края.</strong></p>
+    </section>
+    
+ 
+
+    <!-- программа -->
+    <section id="tour-programs" style="display: none;">
+      <h2>Наши туры</h2>
+      <div class="tour-nav">
+        <button data-target="tour1">Поющие скалы</button>
+        <button data-target="tour2">Синяя «Золотые скалы»</button>
+        <button data-target="tour3">Амга</button>
+        <button data-target="tour4">Тумара</button>
+        <button data-target="tour5">Белянка</button>
+        <button data-target="tour6">Ленские столбы</button>
+      </div>
+    
+      <div id="tour1" class="tour-detail">
+        <div class="glass-name">
+          <h2 class="tour-title">Трехдневный тур «Поющие скалы священной реки Синяя»</h2>
+          <p><strong>"Саха Турсервис"</strong> приглашает вас в уникальное путешествие к Поющим скалам на берегах священной реки Синяя – месте силы, овеянном легендами.</p>
+        </div>
+        <div class="tour-main">
+          <div class="tour-block">
+            <div class="glass-block">
+              <h3>Что вас ждет:</h3>
+              <ul>
+                <li>Загадочные Поющие скалы высотой до 180 м – поют на ветру</li>
+                <li>Священные энергетические места с историей</li>
+                <li>Живописные пейзажи и кристально чистая вода</li>
+                <li>Рассказы о традициях и мифах</li>
+                <li>Ночевка под звездами и душевные посиделки</li>
+              </ul>
+            </div>
+    
+            <div class="glass-block">
+              <h3>Программа тура (3 дня / 2 ночи):</h3>
+              <ul>
+                <li><strong>День 1:</strong> Сбор в Якутске → выезд в с. Тит-Ары → прибытие на базу в с. Синск → размещение и ужин</li>
+                <li><strong>День 2:</strong> Подъем → завтрак → лодочная экскурсия к Поющим скалам → фотосессия и обед → вечер у костра</li>
+                <li><strong>День 3:</strong> Завтрак → свободное время → возвращение в Якутск</li>
+              </ul>
+            </div>
+              
+            <div class="glass-block">
+              <h3>Стоимость и условия:</h3>
+              <ul>
+                <li>✔ Группа: 4–8 человек</li>
+                <li>✔ Включено: трансфер, проживание, питание, услуги гида, страховка</li>
+                <li>✔ Цена: <strong>30 000 руб./чел</strong></li>
+              </ul>
+            </div>
+    
+            
+            <div class="glass-block">
+              <p><strong>Телефон:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+              <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+            </div>
+          </div>
+
+          <div class="tour-photo">
+            <img src="img/blue.jpg" alt="Синяя река 1">
+            <img src="img/blue1.JPG" alt="Синяя река 2">
+            <img src="img/blue3.jpg" alt="Синяя река 3">
+          </div>
+        </div>
+
+        <div class="tour-detail-stat">
+          <p><em>Откройте тайны священной реки Синяя – путешествие, которое останется в памяти навсегда!</em></p>
+        </div>
+        
+      </div>
+
+      <div id="tour2" class="tour-detail">
+        <div class="glass-name">
+          <h2 class="tour-title">Сплав по реке Синяя «Золотые скалы»</h2>
+          <p><strong>Легендарный маршрут по самым живописным местам Якутии!</strong></p>
+          <p>«Саха Турсервис» приглашает вас на незабываемый 4-дневный сплав по реке Синяя:</p>
+          <ul>
+            <li>Золотистые скалы, меняющие цвет на закате</li>
+            <li>Древние наскальные рисунки и сакральные места</li>
+          </ul>
+        </div>
+      
+        <div class="tour-main">
+          <div class="tour-block">
+            <div class="glass-block">
+              <h3>Программа тура:</h3>
+              <ul>
+                <li><strong>День 1:</strong> Сбор в Якутске → выезд в с. Тит-Ары → прибытие на базу в Синске → размещение и ужин</li>
+                <li><strong>День 2:</strong> Завтрак → путь вверх по реке Синяя (до 45 км) → смотровая площадка и фото → ужин у костра, ночевка в палатках</li>
+                <li><strong>День 3:</strong> Завтрак → инструктаж и сборка катамаранов → сплав с остановкой у наскальных рисунков → сплав до базы → ужин и ночлег</li>
+                <li><strong>День 4:</strong> Завтрак → свободное время → возвращение в Якутск</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Условия:</h3>
+              <ul>
+                <li>✔ Продолжительность: 4 дня / 3 ночи</li>
+                <li>✔ Подходит для новичков (от 12 лет)</li>
+                <li>✔ Группа: 4–8 человек</li>
+                <li>✔ Снаряжение: катамараны, спасжилеты, палатки</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Включено в стоимость:</h3>
+              <ul>
+                <li>✔ Трансферы</li>
+                <li>✔ Питание (походная кухня)</li>
+                <li>✔ Услуги гида</li>
+                <li>✔ Аренда снаряжения (палатки, катамараны, спасжилеты)</li>
+                <li>✔ Страховка</li>
+                <li>✔ Спутниковый телефон (на случай ЧС)</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <p><strong>Бронирование:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+                <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+            </div>
+          </div>
+
+          <div class="tour-photo">
+            <img src="img/gold.jpg" alt="Золотые скалы 1">
+            <img src="img/gold1.jpeg" alt="Золотые скалы 2">
+            <img src="img/gold2.jpg" alt="Золотые скалы 3">
+            <img src="img/gold3.jpg" alt="Золотые скалы 4">
+          </div>
+        </div>
+        
+      
+        <div class="tour-detail-stat">
+          <p><em>Откройте тайны священной реки Синяя – путешествие, которое останется в памяти навсегда!</em></p>
+        </div>
+      </div>
+
+      <div id="tour3" class="tour-detail">
+        <div class="glass-name">
+          <h2 class="tour-title">Сплав по реке Амга и Харама Хайата</h2>
+          <p><strong>Короткое, но насыщенное приключение в сердце Якутии!</strong></p>
+          <p>«Саха Турсервис» приглашает на 3-дневный сплав по красивейшей реке Амга с посещением легендарного горного массива Харама Хайата — священного места, овеянного преданиями.</p>  
+        </div>
+
+        <div class="tour-main">
+          <div class="tour-block">
+            <div class="glass-block">
+              <h3>Что вас ждет:</h3>
+              <ul>
+                <li>Живописные пейзажи — тайга, скалы, песчаные берега</li>
+                <li>Рыбалка — хариус, щука, ленок (снасти с собой)</li>
+                <li>Комфортный кемпинг — ночевки в палатках на берегу</li>
+                <li>Насытка — сплав, экскурсии, костер</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Программа тура (3 дня / 2 ночи):</h3>
+              <ul>
+                <li><strong>День 1:</strong> Сбор в Якутске → выезд в Амгинский район → разбивка лагеря → ужин и рыбалка</li>
+                <li><strong>День 2:</strong> Завтрак → сборка катамаранов → сплав до Харама Хайата → купание, рыбалка → ночевка</li>
+                <li><strong>День 3:</strong> Завтрак → сплав до с. Абага → выезд обратно в Якутск</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Условия:</h3>
+              <ul>
+                <li>✔ Продолжительность: 3 дня / 2 ночи</li>
+                <li>✔ Сложность: подходит для новичков (от 12 лет)</li>
+                <li>✔ Группа: 6–10 человек</li>
+                <li>✔ Снаряжение: катамараны, спасжилеты, палатки</li>
+              </ul>
+            </div>
+    
+          
+            <div class="glass-block">
+              <h3>Включено в стоимость:</h3>
+              <ul>
+                <li>✔ Аренда катамаранов и спас. снаряжения</li>
+                <li>✔ Трансферы</li>
+                <li>✔ Питание (походная кухня)</li>
+                <li>✔ Услуги гида</li>
+                <li>✔ Страховка</li>
+              </ul>
+            </div>    
+          
+            <div class="glass-block">
+              <p><strong>Бронирование:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+                <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+            </div>
+          </div>
+
+          <div class="tour-photo">
+            <img src="img/amga.jpeg" alt="Амга1">
+            <img src="img/amga1.jpg" alt="Амга 2">
+            <img src="img/amga2.jpeg" alt="Амга 3">
+            <img src="img/amga3.jpg" alt="Амга 4">
+            <img src="img/amga4.jpg" alt="Амга 5">
+          </div>
+        </div>
+        
+      
+        <div class="tour-detail-stat">
+          <p><em>Откройте тайны священной реки Амга – путешествие, которое останется в памяти навсегда!</em></p>
+        </div>
+
+      </div>
+
+      <div id="tour4" class="tour-detail">
+        <div class="glass-name">
+          <h2 class="tour-title">Рыболовный тур по горной реке Тумара</h2>
+          <p><strong>Трофейная рыбалка в диких уголках Якутии!</strong></p>
+          <p>«Саха Турсервис» приглашает на 3-дневную рыбалку на реке Тумара — идеальное место для ловли тайменя, ленка и хариуса в условиях нетронутой природы.</p>  
+        </div>
+
+        <div class="tour-main">
+          <div class="tour-block">
+            <div class="glass-block">
+              <h3>Особенности тура:</h3>
+              <ul>
+                <li>Богатые рыбные угодья — таймени до 20 кг</li>
+                <li>Доступ только на лодках с водомётом — места дикие и удалённые</li>
+                <li>Опытные проводники — знают лучшие точки</li>
+                <li>Комфортный лагерь — палатки, полевая кухня</li>
+                <li>Идеальный баланс экстрима, уединения и трофеев</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Программа тура (3 дня / 2 ночи):</h3>
+              <ul>
+                <li><strong>День 1:</strong> Сбор → выезд из Якутска → база в с. Тюбя → ужин, ночевка</li>
+                <li><strong>День 2:</strong> Завтрак → сплав по Лене до устья Тумары → подъём по реке → рыбалка, лагерь</li>
+                <li><strong>День 3:</strong> Утренняя рыбалка → возвращение в Тюбю → выезд в Якутск</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Условия:</h3>
+              <ul>
+                <li>✔ Сезон: июнь – сентябрь</li>
+                <li>✔ Группа: 4–8 человек</li>
+                <li>✔ Снаряжение: лодки, спиннинги, спасжилеты</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Что взять с собой:</h3>
+              <ul>
+                <li>✔ Тёплая одежда (даже летом ночи до +5°C)</li>
+                <li>✔ Дождевик</li>
+                <li>✔ Обувь (сапоги и запасная пара)</li>
+                <li>✔ Перекус (сухпаёк)</li>
+                <li>✔ Рыболовные снасти (по возможности)</li>
+                <li>✔ Личные лекарства</li>
+                <li>✔ Хорошее настроение!</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Включено:</h3>
+              <ul>
+                <li>✔ Трансфер</li>
+                <li>✔ Питание (походная кухня + свежий улов)</li>
+                <li>✔ Услуги гида</li>
+                <li>✔ Страховка</li>
+                <li>✔ Спутниковый телефон (в случае ЧС)</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <p><strong>Бронирование:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+                <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+            </div>
+          </div>
+
+          <div class="tour-photo">
+            <img src="img/tumada.jpg" alt="Тумара 1">
+            <img src="img/tumada2.jpg" alt="Тумара 2">
+          </div>
+        </div>
+        
+      </div>
+
+      <div id="tour5" class="tour-detail">
+        <div class="glass-name">
+          <h2 class="tour-title">Рыболовный тур на реке Белянка</h2>
+          <p>Мы предлагаем вариант трофейной рыбалки в одном из самых живописных мест Якутии.</p>
+        </div>
+
+        <div class="tour-main">
+          <div class="tour-block">
+            <div class="glass-block">
+              <h3>Программа тура:</h3>
+              <ul>
+                <li><strong>День 1:</strong> Сбор группы в Якутске → трансфер в село Тюбя → размещение → рыбалка в окрестностях → ужин и ночёвка</li>
+                <li><strong>Дни 2–4:</strong> Завтрак → рыбалка на реке Белянка (лодки) → ужин и отдых → баня (по желанию)</li>
+                <li><strong>День 5:</strong> Завтрак → сбор → возвращение в Якутск</li>
+              </ul>
+            </div>
+    
+            <div class="glass-block">
+              <h3>Что включено:</h3>
+              <ul>
+                <li>✔ Трансфер</li>
+                <li>✔ 3-разовое питание (походная кухня)</li>
+                <li>✔ Услуги гида</li>
+                <li>✔ Страховка</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Что взять с собой:</h3>
+              <ul>
+                <li>Тёплая одежда (ночи могут быть холодными)</li>
+                <li>Рыболовные снасти</li>
+                <li>Репелленты от комаров</li>
+              </ul>
+            </div>
+    
+            <div class="glass-block">
+              <p><strong>Бронирование:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+                <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+            </div>
+          </div>
+
+          <div class="tour-photo">
+            <img src="img/belyanka.jpg" alt="Белянка 1">
+            <img src="img/belyanka1.jpg" alt="Белянка 2">
+            <img src="img/belyanka2.jpg" alt="Белянка 3">
+            <img src="img/belyanka3.jpg" alt="Белянка 4">
+          </div>
+        </div>
+      </div>
+
+      <div id="tour6" class="tour-detail">
+        <div class="glass-name">
+          <h2 class="tour-title">Однодневный тур в природный парк «Ленские столбы»</h2>
+          <p><strong>Увидеть чудо природы за 1 день — быстро, комфортно и незабываемо!</strong></p>
+          <p>«Саха Турсервис» предлагает маршрут для тех, кто хочет посетить знаменитые Ленские столбы всего за один день!</p>
+        </div>
+
+        <div class="tour-main">
+          <div class="tour-block">
+            <div class="glass-block">
+              <h3>Программа:</h3>
+              <ul>
+                <li>✔ Сбор туристов с адресов → выезд в с. Тит-Ары</li>
+                <li>✔ Пересадка на лодки → 30 минут до парка</li>
+                <li>✔ Экскурсия по столбам и подъём на смотровую площадку</li>
+                <li>✔ Обед-пикник на природе</li>
+                <li>✔ Обратный путь и возвращение в Якутск</li>
+              </ul>
+            </div>
+    
+            <div class="glass-block">
+              <h3>Преимущества:</h3>
+              <ul>
+                <li>Уникальные впечатления — объект ЮНЕСКО и панорамы с высоты 100 м</li>
+                <li>Экономия времени — формат 1 дня без потери качества</li>
+                <li>Идеально для контента — фото, сторис, воспоминания!</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <h3>Что взять с собой:</h3>
+              <ul>
+                <li>✔ Удобную обувь</li>
+                <li>✔ Фотоаппарат или смартфон</li>
+                <li>✔ Пауэрбанк и хорошее настроение</li>
+              </ul>
+            </div>
+          
+            <div class="glass-block">
+              <p><strong>Бронирование:</strong> <a href="tel:+79627369596">+7 962 736 95 96</a><br>
+                <a href="https://wa.me/79627369596" target="_blank">WhatsApp</a> / <a href="https://t.me/+79627369596" target="_blank">Telegram</a></p>
+            </div>
+          </div>
+
+          <div class="tour-photo">
+            <img src="img/stolby.jpeg" alt="Столбы 1">
+            <img src="img/stolby1.jpg" alt="Столбы 2">
+            <img src="img/stolby2.jpg" alt="Столбы 2">
+            <img src="img/stolby3.jpeg" alt="Столбы 2">
+
+          </div>
+        </div>
+        
+      
+        <div class="tour-detail-stat">
+          <p><em>P.S. Возьмите с собой хорошее настроение — остальное мы берём на себя! 😊</em></p>
+        </div>
+      </div>      
+    </section>
+
+  </div>
+
+  <!-- Контактная информация -->
+  <footer>
+    <p>Телефон: <a href="tel:+79627369596">+7 962 736 95 96</a></p>
+    <p>Email: <a href="mailto:info@sakhatour.ru">info@sakhatour.ru</a></p>
+    <p>© 2025 Саха Турсервис</p>
+  </footer>   
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // === Навигация, бургер и overlay ===
+      const burger = document.getElementById('burger');
+      const mobileNav = document.getElementById('mobile-nav');
+      const navOverlay = document.getElementById('nav-overlay');
+      const showProgramsMobile = document.getElementById("show-programs");
+      const showProgramsDesktop = document.getElementById("show-programs-desktop");
+      const allSections = document.querySelectorAll("section");
+      const tourSection = document.getElementById("tour-programs");
+      const tourButtons = document.querySelectorAll(".tour-button");
+      const tourDetails = document.querySelectorAll(".tour-detail");
+      const navLinks = document.querySelectorAll("nav a");
+  
+      // === Бургер-меню (моб)
+      if (burger && mobileNav && navOverlay) {
+        burger.addEventListener('click', () => {
+          mobileNav.classList.toggle('open');
+          navOverlay.classList.toggle('active');
+        });
+  
+        navOverlay.addEventListener('click', () => {
+          mobileNav.classList.remove('open');
+          navOverlay.classList.remove('active');
+        });
+  
+        document.querySelectorAll('#mobile-nav a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileNav.classList.remove('open');
+            navOverlay.classList.remove('active');
+          });
+        });
+      }
+  
+      // === Smooth scroll для якорей
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+          const targetId = this.getAttribute("href");
+          if (targetId.length > 1 && document.querySelector(targetId)) {
+            e.preventDefault();
+            const yOffset = -120;
+            const element = document.querySelector(targetId);
+            const y = element.getBoundingClientRect().top + window.scrollY + yOffset;
+            window.scrollTo({ top: y, behavior: 'smooth' });
+          }
+        });
+      });
+  
+      // === Показ только первой .tour-detail при загрузке
+      document.querySelector('.tour-detail')?.classList.add('active');
+  
+      // === Переключение внутри "Программы" по .tour-nav button
+      const buttons = document.querySelectorAll('.tour-nav button');
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          const targetId = button.dataset.target;
+          tourDetails.forEach(detail => {
+            detail.classList.toggle('active', detail.id === targetId);
+          });
+        });
+      });
+  
+      // === Показ конкретного тура
+      function showTour(id) {
+        const target = document.getElementById(id);
+        if (!target) return;
+        tourDetails.forEach(el => el.classList.remove("active"));
+        requestAnimationFrame(() => {
+          target.classList.add("active");
+          const yOffset = -500;
+          const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        });
+      }
+  
+      // === Кнопка "Программы" на мобилке
+      if (showProgramsMobile) {
+        showProgramsMobile.addEventListener("click", function (e) {
+          e.preventDefault();
+          mobileNav.classList.remove('open');
+          navOverlay.classList.remove('active');
+          allSections.forEach(section => {
+            section.style.display = section.id === "tour-programs" ? "block" : "none";
+          });
+          showTour("tour1");
+        });
+      }
+  
+      // === Кнопка "Программы" на десктопе
+      if (showProgramsDesktop) {
+        showProgramsDesktop.addEventListener("click", function (e) {
+          e.preventDefault();
+          allSections.forEach(section => {
+            section.style.display = section.id === "tour-programs" ? "block" : "none";
+          });
+          showTour("tour1");
+        });
+      }
+  
+      // === Кнопки "Подробнее" в списке анонсов
+      tourButtons.forEach(btn => {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href').substring(1);
+          allSections.forEach(section => {
+            section.style.display = section.id === "tour-programs" ? "block" : "none";
+          });
+          tourDetails.forEach(el => el.classList.remove('active'));
+          showTour(targetId);
+        });
+      });
+  
+      // === Все ссылки, кроме "Программы", восстанавливают остальные секции
+      navLinks.forEach(link => {
+        if (link.id !== "show-programs" && link.id !== "show-programs-desktop") {
+          link.addEventListener("click", () => {
+            tourSection.style.display = "none";
+            allSections.forEach(section => {
+              if (section.id !== "tour-programs") {
+                section.style.display = "block";
+              }
+            });
+          });
+        }
+      });
+  
+      // === По умолчанию показать "Главную" секцию
+      const defaultSection = document.getElementById("first");
+      if (defaultSection) {
+        allSections.forEach(section => {
+          section.style.display = section === defaultSection ? "block" : "none";
+        });
+      }
+    });
+  </script>
+  
+  
+  
+</body>
+</html>
